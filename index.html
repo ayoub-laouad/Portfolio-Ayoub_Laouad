@@ -291,20 +291,20 @@ footer { padding-block: 2.5rem 3rem; color: var(--muted); font-size: .88rem; dis
     <div class="section-head reveal">
       <p class="eyebrow">Projets récents</p>
       <h2>Des outils construits pour de <span class="hl">vrais besoins</span></h2>
-      <p>Trois projets de 2026 : une application pour un client, un site pour une association et un prototype de produit. Pour chacun, le besoin de départ, ce que j'ai construit et ce que ça donne.</p>
+      <p>Quatre projets de 2026 : une application de gestion pour une agence immobilière, un site pour une association et deux produits que je développe. Pour chacun, le besoin de départ, ce que j'ai construit et ce que ça donne.</p>
     </div>
 
     <article class="fiche reveal">
-      <div class="shot-wrap"><div class="shot"><img src="img/contrats.jpg" alt="Contrats Omar : formulaire à gauche, contrat de bail rédigé en direct à droite" loading="lazy"></div></div>
+      <div class="shot-wrap"><div class="shot"><img src="img/agence.jpg" alt="Agence Immobilière Omar : tableau de bord avec biens disponibles, loyers impayés et fins de bail (données fictives)" loading="lazy"></div></div>
       <div>
-        <div class="meta"><span class="status live">Livré au client</span><span class="eyebrow">Novembre 2026</span></div>
-        <h3>Contrats Omar</h3>
-        <p class="pitch">Une application qui rédige un contrat de bail complet, en français ou en arabe, à partir d'un seul formulaire.</p>
+        <div class="meta"><span class="status live">Livré au client</span><span class="eyebrow">Novembre – décembre 2026</span></div>
+        <h3>Agence Immobilière Omar</h3>
+        <p class="pitch">L'application de gestion d'une agence immobilière : elle rédige les contrats de bail en français ou en arabe, tient le catalogue des biens et suit les loyers.</p>
         <dl class="rows">
-          <div class="row"><dt>Besoin</dt><dd>Chaque contrat était copié d'un ancien fichier Word, puis modifié à la main. Résultat : des articles numérotés deux fois, des préavis contradictoires et des accords de genre oubliés.</dd></div>
-          <div class="row"><dt>Construit</dt><dd>Le contrat s'écrit en direct pendant la saisie, avec les accords de genre et de nombre, le loyer écrit en lettres et les champs oubliés signalés en rouge. Il sort en Word et en PDF sur 2 pages. L'application s'installe sur PC et téléphone et fonctionne sans internet.</dd></div>
-          <div class="row"><dt>Chiffres</dt><dd class="nums"><span class="num">109 documents analysés</span><span class="num">2 langues</span><span class="num">0 connexion requise</span></dd></div>
-          <div class="row"><dt>Stack</dt><dd class="stack">HTML · CSS · JavaScript · application web installable (PWA) · Netlify</dd></div>
+          <div class="row"><dt>Besoin</dt><dd>Chaque contrat était copié d'un ancien fichier Word, puis modifié à la main. Résultat : des articles numérotés deux fois, des préavis contradictoires et des accords de genre oubliés. Les biens, les propriétaires, les clients et les loyers étaient suivis sans outil commun.</dd></div>
+          <div class="row"><dt>Construit</dt><dd>Le contrat s'écrit en direct pendant la saisie, avec les accords de genre et de nombre, le loyer écrit en lettres et les champs oubliés signalés en rouge ; il sort en Word et en PDF sur 2 pages. Depuis décembre 2026, l'application gère toute l'agence : tableau de bord (impayés, fins de bail), catalogue des biens avec photos et filtres, fiches propriétaires et clients, suivi des loyers mois par mois. Les données sont partagées entre le PC du bureau et les téléphones, et la rédaction marche sans internet.</dd></div>
+          <div class="row"><dt>Chiffres</dt><dd class="nums"><span class="num">109 documents analysés</span><span class="num">42 anciens contrats repris</span><span class="num">5 modules</span></dd></div>
+          <div class="row"><dt>Stack</dt><dd class="stack">JavaScript · application web installable (PWA) · Supabase (PostgreSQL) · SQL · Netlify</dd></div>
         </dl>
       </div>
     </article>
@@ -340,6 +340,22 @@ footer { padding-block: 2.5rem 3rem; color: var(--muted); font-size: .88rem; dis
         <p class="note">Prototype fonctionnel de bout en bout, pas encore testé dans un vrai restaurant.</p>
       </div>
     </article>
+    <article class="fiche reveal">
+      <div class="shot-wrap"><div class="shot"><img src="img/jobmatch.jpg" alt="JobMatch AI : liste d'offres d'emploi classées par score de correspondance avec le profil" loading="lazy"></div></div>
+      <div>
+        <div class="meta"><span class="status proto">Prototype</span><span class="eyebrow">Décembre 2026</span></div>
+        <h3>JobMatch AI</h3>
+        <p class="pitch">Une plateforme de recherche d'emploi qui explique pourquoi une offre correspond au profil, prépare le dossier de candidature et entraîne à l'entretien à l'oral.</p>
+        <dl class="rows">
+          <div class="row"><dt>Besoin</dt><dd>Un jeune diplômé envoie souvent le même CV à toutes les offres, sans savoir ce qui lui correspond ni ce qui lui manque, et prépare ses entretiens seul, sans retour.</dd></div>
+          <div class="row"><dt>Construit</dt><dd>Un profil rempli depuis le CV, un score de correspondance expliqué critère par critère, un dossier par offre (CV adapté en PDF, lettre, réponses types, envoi par e-mail), un recruteur virtuel qui mène l'entretien à voix haute et note chaque réponse, et une extension Chrome qui pré-remplit les formulaires sans jamais cliquer sur « Envoyer ». L'IA est gratuite et interchangeable, et ne peut rien inventer : postes, dates et compétences viennent toujours du profil.</dd></div>
+          <div class="row"><dt>Chiffres</dt><dd class="nums"><span class="num">7 critères de score</span><span class="num">~200 compétences reconnues</span><span class="num">52 tests automatiques</span></dd></div>
+          <div class="row"><dt>Stack</dt><dd class="stack">FastAPI · React · TypeScript · SQLAlchemy · Groq ou Ollama · embeddings locaux · extension Chrome</dd></div>
+        </dl>
+        <p class="note">Réalise le cahier des charges « Application de recherche d'emploi intelligente ». Prototype complet, en local, pas encore déployé en ligne.</p>
+        <div class="links"><a href="https://github.com/ayoub-laouad/jobmatch-ai" target="_blank" rel="noopener">Code ↗</a></div>
+      </div>
+    </article>
   </section>
 
   <section id="recherche">
@@ -359,6 +375,7 @@ footer { padding-block: 2.5rem 3rem; color: var(--muted); font-size: .88rem; dis
           <li>Modèle de comportement des forces de l'ordre (stress, colère, désescalade) tiré de la littérature sociologique.</li>
           <li>Campagne de 600 simulations sur serveurs de calcul, puis analyse statistique des résultats.</li>
         </ul>
+        <div class="links"><a href="https://github.com/ayoub-laouad/VEP-CLE-Protest-Simulation" target="_blank" rel="noopener">Code du modèle ↗</a></div>
       </div>
       <div class="result">
         <div><b>600</b><span>simulations sur serveurs de calcul</span></div>
@@ -391,19 +408,22 @@ footer { padding-block: 2.5rem 3rem; color: var(--muted); font-size: .88rem; dis
         <span class="tag">IA</span>
         <h3>Assistant documentaire 100 % local</h3>
         <p>Poser des questions à des documents PDF privés et obtenir des réponses, sans qu'aucune donnée ne quitte la machine.</p>
-        <p class="stack">LangChain · Ollama (Llama 3.2) · ChromaDB</p>
+        <p class="stack">LangChain · Ollama (Llama 3.2) · ChromaDB · Streamlit</p>
+        <div class="links"><a href="https://github.com/ayoub-laouad/Local-RAG-Chatbot-Pro" target="_blank" rel="noopener">Code ↗</a></div>
       </div>
       <div class="card" data-k="ia">
         <span class="tag">IA</span>
         <h3>Anonymisation de plaques</h3>
         <p>Détection des plaques d'immatriculation marocaines dans une vidéo, puis floutage automatique. 92,7 % de mAP.</p>
-        <p class="stack">YOLOv8 · Python · OpenCV</p>
+        <p class="stack">YOLOv8 · Python · OpenCV · Streamlit</p>
+        <div class="links"><a href="https://github.com/ayoub-laouad/moroccan-plate-anonymizer" target="_blank" rel="noopener">Code ↗</a></div>
       </div>
-      <div class="card" data-k="app">
-        <span class="tag">Application</span>
-        <h3>Recherche d'emploi intelligente</h3>
-        <p>Analyse de CV, collecte d'offres et matching par IA. Cahier des charges, architecture en microservices et pilotage Scrum, en équipe de 3.</p>
-        <p class="stack">Microservices · Scrum · Jira</p>
+      <div class="card" data-k="data">
+        <span class="tag">Data</span>
+        <h3>Analyse de données pays pour l'aide humanitaire</h3>
+        <p>Analyse en composantes principales sur 167 pays pour classer objectivement ceux à aider en priorité avec un budget de 10 millions de dollars.</p>
+        <p class="stack">R · Python · ACP · Jupyter</p>
+        <div class="links"><a href="https://github.com/ayoub-laouad/ACP_Country-LAOUAD_Ayoub" target="_blank" rel="noopener">Code ↗</a></div>
       </div>
       <div class="card" data-k="ia">
         <span class="tag">IA</span>
@@ -431,7 +451,7 @@ footer { padding-block: 2.5rem 3rem; color: var(--muted); font-size: .88rem; dis
     <div class="timeline" id="timeline">
       <span class="fill" id="fill"></span>
       <ol class="tl-list">
-      <li class="tl exp"><span class="dot"></span><div class="box"><time>2026</time><span class="kind">Expérience</span><strong>Projets indépendants</strong><p>Application de contrats de bail pour un client, site de la branche scoute de Salé.</p></div></li>
+      <li class="tl exp"><span class="dot"></span><div class="box"><time>2026</time><span class="kind">Expérience</span><strong>Projets indépendants</strong><p>Application de gestion pour une agence immobilière, site de la branche scoute de Salé, produits Maida et JobMatch AI.</p></div></li>
       <li class="tl exp"><span class="dot"></span><div class="box"><time>03 – 08/2026</time><span class="kind">Expérience</span><strong>Stage de recherche, mémoire de Master</strong><p>GREYC et LITIS, France. Simulation multi-agents, 600 simulations, mémoire noté 17/20.</p></div></li>
       <li class="tl edu"><span class="dot"></span><div class="box"><time>2024 – 2026</time><span class="kind">Formation</span><strong>Master Systèmes d'Information et Systèmes Intelligents</strong><p>INSEA, Rabat. Algorithmique avancée 18,50/20, vision par ordinateur 17,75/20.</p></div></li>
       <li class="tl vol"><span class="dot"></span><div class="box"><time>Depuis 2024</time><span class="kind">Engagement</span><strong>Leader bénévole et trésorier</strong><p>Scoutisme Hassania Marocain, section Routiers, Salé.</p></div></li>
